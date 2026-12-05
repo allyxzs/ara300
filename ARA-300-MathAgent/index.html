@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07162d"><meta name="description" content="ARA 300 — assistente para equações lineares e quadráticas, com resolução passo a passo.">
+  <title>ARA 300 — Laboratório de equações</title><link rel="icon" href="assets/ara-300-logo.png"><link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><img src="assets/ara-300-logo.png" alt="ARA 300 Agent"><span class="online-dot"></span></div>
+      <div class="side-label">MATEMÁTICA</div>
+      <button class="nav active"><span class="nav-icon">∑</span> Solucionador <span class="nav-arrow">›</span></button>
+      <div class="side-card"><div class="side-card-icon">✳</div><strong>Especialista em equações</strong><p>Do primeiro passo à resposta, sem pular o raciocínio.</p></div>
+      <div class="side-bottom"><div class="avatar">A</div><div><strong>allyxzs</strong><small>Espaço de trabalho</small></div><span class="more">•••</span></div>
+    </aside>
+    <main>
+      <header><div class="crumb"><span>Workspace</span><b>/</b><strong>Solucionador</strong></div><div class="header-right"><span class="status"><i></i> MOTOR MATEMÁTICO ATIVO</span><button class="help" title="Sobre o ARA 300">?</button></div></header>
+      <section class="hero"><div class="eyebrow"><span class="spark">✳</span> ARA 300 <span class="pill">MATH AGENT</span></div><h1>Vamos resolver<br><em>isso juntos.</em></h1><p>Equações lineares e quadráticas, explicadas com clareza em cada etapa.</p></section>
+      <section class="workspace">
+        <div class="input-card">
+          <div class="card-top"><div><div class="section-kicker">01 — SUA EQUAÇÃO</div><h2>O que vamos calcular?</h2></div><button id="clear" class="clear">Limpar <span>↺</span></button></div>
+          <label for="equation">DIGITE UMA EQUAÇÃO</label>
+          <div class="equation-box"><span class="fx">ƒ(x)</span><input id="equation" autocomplete="off" spellcheck="false" value="x² - 5x + 6 = 0" aria-label="Digite uma equação"><button id="solve" class="solve">Resolver <span>→</span></button></div>
+          <div class="hint"><span>ⓘ</span> Use <code>x^2</code> ou <code>x²</code>. Ex.: <code>2x + 4 = 0</code> ou <code>x^2 - 5x + 6 = 0</code>.</div>
+          <div class="examples"><span>EXPERIMENTE</span><button data-eq="3x - 12 = 0">3x − 12 = 0</button><button data-eq="x^2 - 5x + 6 = 0">x² − 5x + 6 = 0</button><button data-eq="2x^2 + 3x - 2 = 0">2x² + 3x − 2 = 0</button></div>
+        </div>
+        <div id="result" class="result-card" aria-live="polite">
+          <div class="empty-state"><div class="empty-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="math-chip">x²</div><span class="float f1">+</span><span class="float f2">÷</span><span class="float f3">√</span></div><div class="section-kicker">SEU RACIOCÍNIO, EM FOCO</div><h2>A resposta começa<br>com uma boa pergunta.</h2><p>Digite uma equação acima para ver a resolução detalhada, as raízes e a interpretação matemática.</p></div>
+        </div>
+      </section>
+      <footer><span>ARA 300 <b>·</b> Matemática com método.</span><span>Feito para aprender, não só chegar ao resultado.</span></footer>
+    </main>
+  </div>
+  <script src="src/app.js"></script>
+</body></html>
